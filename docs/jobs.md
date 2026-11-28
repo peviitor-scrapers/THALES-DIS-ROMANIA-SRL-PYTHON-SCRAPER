@@ -8,9 +8,9 @@
 | Brand | Thales |
 | Website | https://www.thalesgroup.com |
 | Career | https://careers.thalesgroup.com/global/en/romania-search-jobs |
-| LastScraped | 2026-11-27 |
+| LastScraped | 2026-11-28 |
 
-## Jobs (35)
+## Jobs (34)
 
 ### Java Software Engineer - Naval Business
 
@@ -84,21 +84,15 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
+### Events & Exhibitions Manager, Northern & Central Europe
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Events---Exhibitions-Manager--Northern---Central-Europe_R0342736](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Events---Exhibitions-Manager--Northern---Central-Europe_R0342736)
+- **Location**: Bucharest
+- **Status**: scraped
+
 ### Operational Security  Access Administrator
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Operational-Security--Access-Administrator_R0346130](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Operational-Security--Access-Administrator_R0346130)
-- **Location**: Bucharest
-- **Status**: scraped
-
-### Technical Lead (Government / Defence Satellite Communications)
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Technical-Lead--Government---Defence-Satellite-Communications-_R0342971](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Technical-Lead--Government---Defence-Satellite-Communications-_R0342971)
-- **Location**: Bucharest
-- **Status**: scraped
-
-### IVQ Infrastructure Engineer (NATO Project)
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/IVQ-Operations-Engineer--NATO-Project-_R0337371](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/IVQ-Operations-Engineer--NATO-Project-_R0337371)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -120,15 +114,21 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Events & Exhibitions Manager, Northern & Central Europe
+### Technical Lead (Government / Defence Satellite Communications)
 
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Events---Exhibitions-Manager--Northern---Central-Europe_R0342736](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Events---Exhibitions-Manager--Northern---Central-Europe_R0342736)
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Technical-Lead--Government---Defence-Satellite-Communications-_R0342971](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Technical-Lead--Government---Defence-Satellite-Communications-_R0342971)
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Identity and Access Management
+### IVQ Infrastructure Engineer (NATO Project)
 
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Identity-and-Access-Management_R0346135](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Identity-and-Access-Management_R0346135)
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/IVQ-Operations-Engineer--NATO-Project-_R0337371](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/IVQ-Operations-Engineer--NATO-Project-_R0337371)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### QA Automation Engineer | Break It Before the World Does
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/QA-Automation-Engineer---Break-It-Before-the-World-Does_R0333983](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/QA-Automation-Engineer---Break-It-Before-the-World-Does_R0333983)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -162,12 +162,6 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### QA Automation Engineer | Break It Before the World Does
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/QA-Automation-Engineer---Break-It-Before-the-World-Does_R0333983](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/QA-Automation-Engineer---Break-It-Before-the-World-Does_R0333983)
-- **Location**: Bucharest
-- **Status**: scraped
-
 ### Thales Technology Internship: Software Development, Testing & IT Operations
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Thales-Technology-Internship--Software-Development--Testing---IT-Operations_R0346859](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Thales-Technology-Internship--Software-Development--Testing---IT-Operations_R0346859)
@@ -198,21 +192,15 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Senior Solution Architect  (PDA) | Modernize, Innovate, Architect
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-Solution-Architect---PDA----Modernize--Innovate--Architect_R0347699](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-Solution-Architect---PDA----Modernize--Innovate--Architect_R0347699)
-- **Location**: Bucharest
-- **Status**: scraped
-
 ### Fullstack Developer – ECO Application (Java / React)
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Fullstack-Developer---ECO-Application--Java---React-_R0347719-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Fullstack-Developer---ECO-Application--Java---React-_R0347719-1)
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Application Support Analyst/Engineer with French
+### Senior Solution Architect  (PDA) | Modernize, Innovate, Architect
 
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694)
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-Solution-Architect---PDA----Modernize--Innovate--Architect_R0347699](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-Solution-Architect---PDA----Modernize--Innovate--Architect_R0347699)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -222,5 +210,11 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
+### Application Support Analyst/Engineer with French
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694)
+- **Location**: Bucharest
+- **Status**: scraped
+
 ---
-_Generated at 2026-11-27T15:41:43Z_
+_Generated at 2026-11-28T14:37:45Z_
