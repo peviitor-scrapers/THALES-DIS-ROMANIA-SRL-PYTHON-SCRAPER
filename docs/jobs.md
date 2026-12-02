@@ -8,9 +8,15 @@
 | Brand | Thales |
 | Website | https://www.thalesgroup.com |
 | Career | https://careers.thalesgroup.com/global/en/romania-search-jobs |
-| LastScraped | 2026-11-28 |
+| LastScraped | 2026-12-02 |
 
-## Jobs (34)
+## Jobs (35)
+
+### C++ Software Engineer - Defence Naval Business
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/C-C---Software-Engineer---Defence-Naval-Business_R0190603-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/C-C---Software-Engineer---Defence-Naval-Business_R0190603-1)
+- **Location**: Bucharest
+- **Status**: scraped
 
 ### Java Software Engineer - Naval Business
 
@@ -18,9 +24,9 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### C++ Software Engineer - Defence Naval Business
+### MID FullStack Java & Angular (B1 French) – Shape Global Innovation
 
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/C-C---Software-Engineer---Defence-Naval-Business_R0190603-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/C-C---Software-Engineer---Defence-Naval-Business_R0190603-1)
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Elite-Fullstack-Engineer--B1-French---Shape-Global-Innovation_R0331165](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Elite-Fullstack-Engineer--B1-French---Shape-Global-Innovation_R0331165)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -36,33 +42,27 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### DevOps Engineer | Ship Software That Can't Afford to Break
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/DevOps-Engineer---Ship-Software-That-Can-t-Afford-to-Break_R0333964](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/DevOps-Engineer---Ship-Software-That-Can-t-Afford-to-Break_R0333964)
-- **Location**: Bucharest
-- **Status**: scraped
-
 ### Product Owner | Your Backlog Guides Air Traffic
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Product-Owner---Your-Backlog-Guides-Air-Traffic_R0333984](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Product-Owner---Your-Backlog-Guides-Air-Traffic_R0333984)
 - **Location**: Bucharest
 - **Status**: scraped
 
-### IT & Cloud Ops Engineer | Sovereign Cloud, Real Stakes
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/IT---Cloud-Ops-Engineer---Sovereign-Cloud--Real-Stakes_R0333975](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/IT---Cloud-Ops-Engineer---Sovereign-Cloud--Real-Stakes_R0333975)
-- **Location**: Bucharest
-- **Status**: scraped
-
-### MID FullStack Java & Angular (B1 French) – Shape Global Innovation
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Elite-Fullstack-Engineer--B1-French---Shape-Global-Innovation_R0331165](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Elite-Fullstack-Engineer--B1-French---Shape-Global-Innovation_R0331165)
-- **Location**: Bucharest
-- **Status**: scraped
-
 ### AI / Machine Learning Engineer | Models That Guide Missions, Not Ads
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/AI---Machine-Learning-Engineer---Models-That-Guide-Missions--Not-Ads_R0333980-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/AI---Machine-Learning-Engineer---Models-That-Guide-Missions--Not-Ads_R0333980-1)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### DevOps Engineer | Ship Software That Can't Afford to Break
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/DevOps-Engineer---Ship-Software-That-Can-t-Afford-to-Break_R0333964](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/DevOps-Engineer---Ship-Software-That-Can-t-Afford-to-Break_R0333964)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### IT & Cloud Ops Engineer | Sovereign Cloud, Real Stakes
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/IT---Cloud-Ops-Engineer---Sovereign-Cloud--Real-Stakes_R0333975](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/IT---Cloud-Ops-Engineer---Sovereign-Cloud--Real-Stakes_R0333975)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -192,21 +192,15 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Fullstack Developer – ECO Application (Java / React)
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Fullstack-Developer---ECO-Application--Java---React-_R0347719-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Fullstack-Developer---ECO-Application--Java---React-_R0347719-1)
-- **Location**: Bucharest
-- **Status**: scraped
-
 ### Senior Solution Architect  (PDA) | Modernize, Innovate, Architect
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-Solution-Architect---PDA----Modernize--Innovate--Architect_R0347699](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-Solution-Architect---PDA----Modernize--Innovate--Architect_R0347699)
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Data engineer
+### Fullstack Developer – ECO Application (Java / React)
 
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Data-engineer_R0346226](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Data-engineer_R0346226)
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Fullstack-Developer---ECO-Application--Java---React-_R0347719-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Fullstack-Developer---ECO-Application--Java---React-_R0347719-1)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -216,5 +210,17 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
+### Data engineer
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Data-engineer_R0346226](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Data-engineer_R0346226)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### Health, Safety, and Environment (HSE) Manager
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Health--Safety--and-Environment--HSE--Manager_R0348881](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Health--Safety--and-Environment--HSE--Manager_R0348881)
+- **Location**: Bucharest
+- **Status**: scraped
+
 ---
-_Generated at 2026-11-28T14:37:45Z_
+_Generated at 2026-12-02T00:32:56Z_
