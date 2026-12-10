@@ -8,9 +8,9 @@
 | Brand | Thales |
 | Website | https://www.thalesgroup.com |
 | Career | https://careers.thalesgroup.com/global/en/romania-search-jobs |
-| LastScraped | 2026-12-09 |
+| LastScraped | 2026-12-10 |
 
-## Jobs (33)
+## Jobs (31)
 
 ### C++ Software Engineer - Defence Naval Business
 
@@ -72,39 +72,9 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### DevOps Engineer
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/DevOps-Engineer_R0337481](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/DevOps-Engineer_R0337481)
-- **Location**: Bucharest
-- **Status**: scraped
-
 ### Java Developer | Build Systems That Guide Aircraft, Not Ads
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Java-Developer---Build-Systems-That-Guide-Aircraft--Not-Ads_R0333971](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Java-Developer---Build-Systems-That-Guide-Aircraft--Not-Ads_R0333971)
-- **Location**: Bucharest
-- **Status**: scraped
-
-### Events & Exhibitions Manager, Northern & Central Europe
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Events---Exhibitions-Manager--Northern---Central-Europe_R0342736](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Events---Exhibitions-Manager--Northern---Central-Europe_R0342736)
-- **Location**: Bucharest
-- **Status**: scraped
-
-### Operational Security  Access Administrator
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Operational-Security--Access-Administrator_R0346130](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Operational-Security--Access-Administrator_R0346130)
-- **Location**: Bucharest
-- **Status**: scraped
-
-### Senior AI Engineer
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-AI-Engineer_R0346219-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-AI-Engineer_R0346219-1)
-- **Location**: Bucharest
-- **Status**: scraped
-
-### RF HW Development Engineer [Belgium relocation]
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/RF-HW-Development-Engineer--Belgium-relocation-_R0344531](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/RF-HW-Development-Engineer--Belgium-relocation-_R0344531)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -120,9 +90,27 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### QA Automation Engineer | Break It Before the World Does
+### Senior AI Engineer
 
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/QA-Automation-Engineer---Break-It-Before-the-World-Does_R0333983](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/QA-Automation-Engineer---Break-It-Before-the-World-Does_R0333983)
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-AI-Engineer_R0346219-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-AI-Engineer_R0346219-1)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### RF HW Development Engineer [Belgium relocation]
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/RF-HW-Development-Engineer--Belgium-relocation-_R0344531](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/RF-HW-Development-Engineer--Belgium-relocation-_R0344531)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### Events & Exhibitions Manager, Northern & Central Europe
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Events---Exhibitions-Manager--Northern---Central-Europe_R0342736](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Events---Exhibitions-Manager--Northern---Central-Europe_R0342736)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### Engineering Delivery Manager with French
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Engineering-Delivery-Manager_R0342077](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Engineering-Delivery-Manager_R0342077)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -135,6 +123,12 @@
 ### Senior Fullstack Developer (Java/Spring Boot/React) – Build Real Time Inland & Maritime Tracking Systems
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-Fullstack-Developer--Java-Spring-Boot-React----Build-Real-Time-Inland---Maritime-Tracking-Systems_R0347501](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-Fullstack-Developer--Java-Spring-Boot-React----Build-Real-Time-Inland---Maritime-Tracking-Systems_R0347501)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### QA Automation Engineer | Break It Before the World Does
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/QA-Automation-Engineer---Break-It-Before-the-World-Does_R0333983](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/QA-Automation-Engineer---Break-It-Before-the-World-Does_R0333983)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -204,11 +198,5 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Sales Manager (Civil Identity, Border & Travel, Public Security Solutions)
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Sales-Manager--Civil-Identity--Border---Travel--Public-Security-Solutions-_R0338193](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Sales-Manager--Civil-Identity--Border---Travel--Public-Security-Solutions-_R0338193)
-- **Location**: Bucharest
-- **Status**: scraped
-
 ---
-_Generated at 2026-12-09T19:31:39Z_
+_Generated at 2026-12-10T21:30:00Z_
