@@ -8,15 +8,9 @@
 | Brand | Thales |
 | Website | https://www.thalesgroup.com |
 | Career | https://careers.thalesgroup.com/global/en/romania-search-jobs |
-| LastScraped | 2026-12-12 |
+| LastScraped | 2026-12-13 |
 
-## Jobs (29)
-
-### C++ Software Engineer - Defence Naval Business
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/C-C---Software-Engineer---Defence-Naval-Business_R0190603-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/C-C---Software-Engineer---Defence-Naval-Business_R0190603-1)
-- **Location**: Bucharest
-- **Status**: scraped
+## Jobs (30)
 
 ### Java Software Engineer - Naval Business
 
@@ -24,9 +18,9 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### MID FullStack Java & Angular (B1 French) – Shape Global Innovation
+### C++ Software Engineer - Defence Naval Business
 
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Elite-Fullstack-Engineer--B1-French---Shape-Global-Innovation_R0331165](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Elite-Fullstack-Engineer--B1-French---Shape-Global-Innovation_R0331165)
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/C-C---Software-Engineer---Defence-Naval-Business_R0190603-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/C-C---Software-Engineer---Defence-Naval-Business_R0190603-1)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -48,15 +42,21 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### AI / Machine Learning Engineer | Models That Guide Missions, Not Ads
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/AI---Machine-Learning-Engineer---Models-That-Guide-Missions--Not-Ads_R0333980-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/AI---Machine-Learning-Engineer---Models-That-Guide-Missions--Not-Ads_R0333980-1)
-- **Location**: Bucharest
-- **Status**: scraped
-
 ### IT & Cloud Ops Engineer | Sovereign Cloud, Real Stakes
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/IT---Cloud-Ops-Engineer---Sovereign-Cloud--Real-Stakes_R0333975](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/IT---Cloud-Ops-Engineer---Sovereign-Cloud--Real-Stakes_R0333975)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### MID FullStack Java & Angular (B1 French) – Shape Global Innovation
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Elite-Fullstack-Engineer--B1-French---Shape-Global-Innovation_R0331165](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Elite-Fullstack-Engineer--B1-French---Shape-Global-Innovation_R0331165)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### AI / Machine Learning Engineer | Models That Guide Missions, Not Ads
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/AI---Machine-Learning-Engineer---Models-That-Guide-Missions--Not-Ads_R0333980-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/AI---Machine-Learning-Engineer---Models-That-Guide-Missions--Not-Ads_R0333980-1)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -66,9 +66,9 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Technical Lead (Government / Defence Satellite Communications)
+### Events & Exhibitions Manager, Northern & Central Europe
 
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Technical-Lead--Government---Defence-Satellite-Communications-_R0342971](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Technical-Lead--Government---Defence-Satellite-Communications-_R0342971)
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Events---Exhibitions-Manager--Northern---Central-Europe_R0342736](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Events---Exhibitions-Manager--Northern---Central-Europe_R0342736)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -81,6 +81,12 @@
 ### RF HW Development Engineer [Belgium relocation]
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/RF-HW-Development-Engineer--Belgium-relocation-_R0344531](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/RF-HW-Development-Engineer--Belgium-relocation-_R0344531)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### Technical Lead (Government / Defence Satellite Communications)
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Technical-Lead--Government---Defence-Satellite-Communications-_R0342971](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Technical-Lead--Government---Defence-Satellite-Communications-_R0342971)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -187,4 +193,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-12T21:08:48Z_
+_Generated at 2026-12-13T20:28:50Z_
