@@ -8,21 +8,9 @@
 | Brand | Thales |
 | Website | https://www.thalesgroup.com |
 | Career | https://careers.thalesgroup.com/global/en/romania-search-jobs |
-| LastScraped | 2026-12-13 |
+| LastScraped | 2026-12-14 |
 
-## Jobs (30)
-
-### Java Software Engineer - Naval Business
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Java-Software-Engineer_R0161685](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Java-Software-Engineer_R0161685)
-- **Location**: Bucharest
-- **Status**: scraped
-
-### C++ Software Engineer - Defence Naval Business
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/C-C---Software-Engineer---Defence-Naval-Business_R0190603-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/C-C---Software-Engineer---Defence-Naval-Business_R0190603-1)
-- **Location**: Bucharest
-- **Status**: scraped
+## Jobs (28)
 
 ### Data Engineer | Pipelines With a Mission (AI Track Inside)
 
@@ -45,12 +33,6 @@
 ### IT & Cloud Ops Engineer | Sovereign Cloud, Real Stakes
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/IT---Cloud-Ops-Engineer---Sovereign-Cloud--Real-Stakes_R0333975](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/IT---Cloud-Ops-Engineer---Sovereign-Cloud--Real-Stakes_R0333975)
-- **Location**: Bucharest
-- **Status**: scraped
-
-### MID FullStack Java & Angular (B1 French) – Shape Global Innovation
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Elite-Fullstack-Engineer--B1-French---Shape-Global-Innovation_R0331165](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Elite-Fullstack-Engineer--B1-French---Shape-Global-Innovation_R0331165)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -144,12 +126,6 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Senior Solution Architect  (PDA) | Modernize, Innovate, Architect
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-Solution-Architect---PDA----Modernize--Innovate--Architect_R0347699](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-Solution-Architect---PDA----Modernize--Innovate--Architect_R0347699)
-- **Location**: Bucharest
-- **Status**: scraped
-
 ### Fullstack Developer – ECO Application (Java / React)
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Fullstack-Developer---ECO-Application--Java---React-_R0347719-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Fullstack-Developer---ECO-Application--Java---React-_R0347719-1)
@@ -174,15 +150,15 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Application Support Analyst/Engineer with French
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694)
-- **Location**: Bucharest
-- **Status**: scraped
-
 ### SAP Security Engineer
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/SAP-Security-Engineer_R0346841](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/SAP-Security-Engineer_R0346841)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### Application Support Analyst/Engineer with French
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -192,5 +168,17 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
+### C++ Software Engineer - Defence Naval Business
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/C-C---Software-Engineer---Defence-Naval-Business_R0190603-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/C-C---Software-Engineer---Defence-Naval-Business_R0190603-1)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### Java Software Engineer - Naval Business
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Java-Software-Engineer_R0161685](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Java-Software-Engineer_R0161685)
+- **Location**: Bucharest
+- **Status**: scraped
+
 ---
-_Generated at 2026-12-13T20:28:50Z_
+_Generated at 2026-12-14T23:40:08Z_
