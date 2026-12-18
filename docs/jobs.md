@@ -8,7 +8,7 @@
 | Brand | Thales |
 | Website | https://www.thalesgroup.com |
 | Career | https://careers.thalesgroup.com/global/en/romania-search-jobs |
-| LastScraped | 2026-12-17 |
+| LastScraped | 2026-12-18 |
 
 ## Jobs (31)
 
@@ -138,12 +138,6 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Application Support Analyst/Engineer with French
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694)
-- **Location**: Bucharest
-- **Status**: scraped
-
 ### SAP Security Engineer
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/SAP-Security-Engineer_R0346841](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/SAP-Security-Engineer_R0346841)
@@ -198,5 +192,11 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
+### Application Support Analyst/Engineer with French
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694)
+- **Location**: Bucharest
+- **Status**: scraped
+
 ---
-_Generated at 2026-12-17T11:58:44Z_
+_Generated at 2026-12-18T11:40:54Z_
