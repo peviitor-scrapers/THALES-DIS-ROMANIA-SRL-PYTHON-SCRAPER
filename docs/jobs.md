@@ -8,9 +8,9 @@
 | Brand | Thales |
 | Website | https://www.thalesgroup.com |
 | Career | https://careers.thalesgroup.com/global/en/romania-search-jobs |
-| LastScraped | 2026-12-21 |
+| LastScraped | 2026-12-22 |
 
-## Jobs (31)
+## Jobs (29)
 
 ### Data Engineer | Pipelines With a Mission (AI Track Inside)
 
@@ -78,12 +78,6 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Software Discipline Manager
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Software-Discipline-Manager_R0346048](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Software-Discipline-Manager_R0346048)
-- **Location**: Bucharest
-- **Status**: scraped
-
 ### Senior Fullstack Developer (Java/Spring Boot/React) – Build Real Time Inland & Maritime Tracking Systems
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-Fullstack-Developer--Java-Spring-Boot-React----Build-Real-Time-Inland---Maritime-Tracking-Systems_R0347501](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-Fullstack-Developer--Java-Spring-Boot-React----Build-Real-Time-Inland---Maritime-Tracking-Systems_R0347501)
@@ -96,9 +90,9 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Engineering Delivery Manager with French
+### Software Discipline Manager
 
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Engineering-Delivery-Manager_R0342077](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Engineering-Delivery-Manager_R0342077)
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Software-Discipline-Manager_R0346048](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Software-Discipline-Manager_R0346048)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -138,6 +132,12 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
+### DevOps Engineer | Ship Software That Can't Afford to Break
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/DevOps-Engineer---Ship-Software-That-Can-t-Afford-to-Break_R0333964](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/DevOps-Engineer---Ship-Software-That-Can-t-Afford-to-Break_R0333964)
+- **Location**: Bucharest
+- **Status**: scraped
+
 ### C++ Software Engineer - Defence Naval Business
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/C-C---Software-Engineer---Defence-Naval-Business_R0190603-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/C-C---Software-Engineer---Defence-Naval-Business_R0190603-1)
@@ -150,15 +150,27 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### DevOps Engineer | Ship Software That Can't Afford to Break
+### Application Support Analyst/Engineer with French
 
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/DevOps-Engineer---Ship-Software-That-Can-t-Afford-to-Break_R0333964](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/DevOps-Engineer---Ship-Software-That-Can-t-Afford-to-Break_R0333964)
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### Product & Service Owner
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Product---Service-Owner_R0342476](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Product---Service-Owner_R0342476)
 - **Location**: Bucharest
 - **Status**: scraped
 
 ### Health, Safety, and Environment (HSE) Manager
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Health--Safety--and-Environment--HSE--Manager_R0348881](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Health--Safety--and-Environment--HSE--Manager_R0348881)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### Network Engineer
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Network-engineer_R0337473](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Network-engineer_R0337473)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -174,29 +186,5 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Product & Service Owner
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Product---Service-Owner_R0342476](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Product---Service-Owner_R0342476)
-- **Location**: Bucharest
-- **Status**: scraped
-
-### Network Engineer
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Network-engineer_R0337473](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Network-engineer_R0337473)
-- **Location**: Bucharest
-- **Status**: scraped
-
-### Application Support Analyst/Engineer with French
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694)
-- **Location**: Bucharest
-- **Status**: scraped
-
-### Fullstack Developer – ECO Application (Java / React)
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Fullstack-Developer---ECO-Application--Java---React-_R0347719-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Fullstack-Developer---ECO-Application--Java---React-_R0347719-1)
-- **Location**: Bucharest
-- **Status**: scraped
-
 ---
-_Generated at 2026-12-21T13:39:33Z_
+_Generated at 2026-12-22T13:02:56Z_
