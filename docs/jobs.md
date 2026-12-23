@@ -8,9 +8,9 @@
 | Brand | Thales |
 | Website | https://www.thalesgroup.com |
 | Career | https://careers.thalesgroup.com/global/en/romania-search-jobs |
-| LastScraped | 2026-12-22 |
+| LastScraped | 2026-12-23 |
 
-## Jobs (29)
+## Jobs (31)
 
 ### Data Engineer | Pipelines With a Mission (AI Track Inside)
 
@@ -30,27 +30,21 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### IT & Cloud Ops Engineer | Sovereign Cloud, Real Stakes
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/IT---Cloud-Ops-Engineer---Sovereign-Cloud--Real-Stakes_R0333975](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/IT---Cloud-Ops-Engineer---Sovereign-Cloud--Real-Stakes_R0333975)
-- **Location**: Bucharest
-- **Status**: scraped
-
 ### AI / Machine Learning Engineer | Models That Guide Missions, Not Ads
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/AI---Machine-Learning-Engineer---Models-That-Guide-Missions--Not-Ads_R0333980-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/AI---Machine-Learning-Engineer---Models-That-Guide-Missions--Not-Ads_R0333980-1)
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Java Developer | Build Systems That Guide Aircraft, Not Ads
+### IT & Cloud Ops Engineer | Sovereign Cloud, Real Stakes
 
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Java-Developer---Build-Systems-That-Guide-Aircraft--Not-Ads_R0333971](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Java-Developer---Build-Systems-That-Guide-Aircraft--Not-Ads_R0333971)
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/IT---Cloud-Ops-Engineer---Sovereign-Cloud--Real-Stakes_R0333975](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/IT---Cloud-Ops-Engineer---Sovereign-Cloud--Real-Stakes_R0333975)
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Events & Exhibitions Manager, Northern & Central Europe
+### Java Developer | Build Systems That Guide Aircraft, Not Ads
 
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Events---Exhibitions-Manager--Northern---Central-Europe_R0342736](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Events---Exhibitions-Manager--Northern---Central-Europe_R0342736)
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Java-Developer---Build-Systems-That-Guide-Aircraft--Not-Ads_R0333971](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Java-Developer---Build-Systems-That-Guide-Aircraft--Not-Ads_R0333971)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -66,9 +60,15 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### QA Automation Engineer | Break It Before the World Does
+### Events & Exhibitions Manager, Northern & Central Europe
 
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/QA-Automation-Engineer---Break-It-Before-the-World-Does_R0333983](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/QA-Automation-Engineer---Break-It-Before-the-World-Does_R0333983)
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Events---Exhibitions-Manager--Northern---Central-Europe_R0342736](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Events---Exhibitions-Manager--Northern---Central-Europe_R0342736)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### Engineering Delivery Manager with French
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Engineering-Delivery-Manager_R0342077](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Engineering-Delivery-Manager_R0342077)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -81,6 +81,12 @@
 ### Senior Fullstack Developer (Java/Spring Boot/React) – Build Real Time Inland & Maritime Tracking Systems
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-Fullstack-Developer--Java-Spring-Boot-React----Build-Real-Time-Inland---Maritime-Tracking-Systems_R0347501](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Senior-Fullstack-Developer--Java-Spring-Boot-React----Build-Real-Time-Inland---Maritime-Tracking-Systems_R0347501)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### QA Automation Engineer | Break It Before the World Does
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/QA-Automation-Engineer---Break-It-Before-the-World-Does_R0333983](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/QA-Automation-Engineer---Break-It-Before-the-World-Does_R0333983)
 - **Location**: Bucharest
 - **Status**: scraped
 
@@ -150,12 +156,6 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Application Support Analyst/Engineer with French
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694)
-- **Location**: Bucharest
-- **Status**: scraped
-
 ### Product & Service Owner
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Product---Service-Owner_R0342476](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Product---Service-Owner_R0342476)
@@ -186,5 +186,17 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
+### Application Support Analyst/Engineer with French
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Application-Support-Engineer-with-French_R0347694)
+- **Location**: Bucharest
+- **Status**: scraped
+
+### Database Engineer
+
+- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Database-Engineer_R0340640-1](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Database-Engineer_R0340640-1)
+- **Location**: Bucharest
+- **Status**: scraped
+
 ---
-_Generated at 2026-12-22T13:02:56Z_
+_Generated at 2026-12-23T12:46:55Z_
