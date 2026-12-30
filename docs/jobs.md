@@ -8,9 +8,9 @@
 | Brand | Thales |
 | Website | https://www.thalesgroup.com |
 | Career | https://careers.thalesgroup.com/global/en/romania-search-jobs |
-| LastScraped | 2026-12-29 |
+| LastScraped | 2026-12-30 |
 
-## Jobs (29)
+## Jobs (28)
 
 ### Data Engineer | Pipelines With a Mission (AI Track Inside)
 
@@ -114,12 +114,6 @@
 - **Location**: Bucharest
 - **Status**: scraped
 
-### Identity and Access Management
-
-- **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Identity-and-Access-Management_R0346135](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/Identity-and-Access-Management_R0346135)
-- **Location**: Bucharest
-- **Status**: scraped
-
 ### SAP Security Engineer
 
 - **URL**: [https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/SAP-Security-Engineer_R0346841](https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/SAP-Security-Engineer_R0346841)
@@ -187,4 +181,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-29T14:04:36Z_
+_Generated at 2026-12-30T13:16:22Z_
